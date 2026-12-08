@@ -95,3 +95,7 @@ ConvexOpt_school/
   - Some recap-table rates and costs (Day 14).
 - **Fast-moving facts (as of Oct 2026):** solver versions, GPU solver features (Gurobi PDHG on GPU, cuOpt, cuPDLP, OSQP 1.x CUDA), CVXPY's solver table counts (31 LP / 25 QP / 17 SOCP / 9 SDP, re-checked 2026-10-26), and the cvxpylayers 1.2.0 release (2026-05-19).
 - **Testing limits:** the phone layout was checked at 360 px inside a headless iframe, and no page scrolls sideways. It has not yet been checked on a physical phone. Some review screenshots were taken with fallback fonts because Google Fonts requests stalled in headless Edge.
+
+## License
+
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (`LICENSE`): free to view, share and adapt for non-commercial purposes with attribution; adaptations must use the same license. Commercial use is not permitted. Third-party material (papers, figures, quoted text) keeps its original copyright and license.
